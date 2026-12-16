@@ -13,11 +13,11 @@ Ante cualquier duda o fallo en esta página, se le pide al usuario contactar a l
 
 Fechas de Coloquio - Segundo Cuatrimestre de 2026
 ======
-- Primera fecha: Miércoles 09 de diciembre, aula a confirmar, 19.00hs
-- Segunda fecha: Miércoles 16 de diciembre, aula a confirmar, 19.00hs
-- Tercera fecha: Miércoles 17 de febrero, aula a confirmar, 19.00hs
-- Cuarta fecha: Miércoles 24 de febrero, aula a confirmar, 19.00hs
-- Quinta fecha: Miércoles 03 de marzo, aula a confirmar, 19.00hs
+- Primera fecha: Miércoles 09 de diciembre, aula 414, 19.00hs
+- Segunda fecha: Miércoles 16 de diciembre, aula 414, 19.00hs
+- Tercera fecha: Miércoles 17 de febrero, aula 414, 19.00hs
+- Cuarta fecha: Miércoles 24 de febrero, aula 414, 19.00hs
+- Quinta fecha: Miércoles 03 de marzo, aula 414, 19.00hs
 
 Objetivos
 ======
